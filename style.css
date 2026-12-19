@@ -79,3 +79,35 @@ svg.stage-svg{width:100%;height:auto;display:block}
 .lines{background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:14px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.92rem;overflow-x:auto;white-space:pre-wrap}
 footer{color:var(--muted);padding:24px 16px 40px;font-size:.9rem}
 @media(max-width:560px){.bar-row{grid-template-columns:84px 1fr 62px}.ctl label{min-width:118px}header h1{font-size:1.7rem}}
+
+/* enhancements Dec 19 2026 */
+.enhance-block{margin-top:22px;border-top:1px solid var(--border);padding-top:14px}
+.enhance-block h3{margin:0 0 8px}
+.table-scroll{overflow-x:auto}
+.predict-choices{display:flex;flex-direction:column;gap:8px;margin:10px 0}
+.predict-choice{text-align:left;min-height:48px}
+.predict-choice.choice-right{border-color:var(--path);color:var(--path)}
+.predict-choice.choice-wrong{border-color:var(--danger);color:var(--danger)}
+.predict-reveal{background:var(--panel2);border:1px solid var(--border);border-radius:10px;padding:12px;margin-top:10px}
+.predict-reveal p{margin:0}
+.checklist{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px}
+.phase{font-size:.8rem;font-weight:700;color:var(--muted);border:1px solid var(--border);border-radius:999px;padding:5px 11px}
+.phase.phase-now{background:var(--accent);border-color:var(--accent);color:#1a1405}
+.phase.phase-done{color:var(--path);border-color:var(--path)}
+.rec-row{border-bottom:1px dashed var(--border);padding:10px 0}
+.rec-prompt{font-weight:600}
+.rec-answer{margin-top:2px}
+.rec-answer a{color:var(--accent);font-weight:700;text-decoration:none}
+.rec-answer a:hover{text-decoration:underline}
+#mobile-narration{display:none}
+@media(max-width:959px){
+  body{padding-bottom:120px}
+  #mobile-narration{position:fixed;left:10px;right:10px;bottom:10px;z-index:50;
+    background:var(--panel2);border:1px solid var(--accent);border-radius:12px;
+    padding:12px 44px 12px 14px;font-size:.95rem;box-shadow:0 8px 28px rgba(0,0,0,.55);
+    max-height:34vh;overflow-y:auto}
+  #mobile-narration.show{display:block}
+  #mobile-narration b{color:var(--accent)}
+  #mn-close{position:absolute;top:6px;right:6px;background:none;border:none;color:var(--muted);
+    font-size:1rem;min-width:40px;min-height:40px;cursor:pointer}
+}
